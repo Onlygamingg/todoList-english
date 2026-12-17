@@ -284,10 +284,10 @@ final class TodoScreenTaskSupport {
             return label;
         }
         if ("gui.todolist.active".equals(translationKey)) {
-            return "未完成";
+            return "Incomplete";
         }
         if ("gui.todolist.completed".equals(translationKey)) {
-            return "已完成";
+            return "Completed";
         }
         return translationKey;
     }
@@ -525,7 +525,7 @@ final class TodoScreenTaskSupport {
         }
         List<Task> topLevelTasks = filterTasksByProjectAndCompletion(taskManager.getAllTasks(), currentProjectId, completed, true);
         List<Task> scopedTasks = filterTasksByProjectAndCompletion(taskManager.getAllTasks(), currentProjectId, completed, false);
-        // 已完成区补充：当玩家在团队"我的"视图下有已完成的直属子任务时，
+        // 已完成区补充：当玩家在团队"Mine"视图下有已完成的直属子任务时，
         // 即使父任务本身未全部完成，也将其作为上下文条目加入已完成区。
         if (completed && "TEAM_ASSIGNED".equals(viewModeName) && currentPlayerUuid != null && !currentPlayerUuid.isEmpty()) {
             topLevelTasks = supplementParentsWithCompletedSubtasks(taskManager, topLevelTasks, currentProjectId, currentPlayerUuid);

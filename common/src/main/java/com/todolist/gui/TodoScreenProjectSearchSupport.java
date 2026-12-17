@@ -18,9 +18,9 @@ final class TodoScreenProjectSearchSupport {
     private static final int PROJECT_SEARCH_PREFIX_DROPDOWN_PADDING = 4;
     private static final int PROJECT_SEARCH_PREFIX_DROPDOWN_ROW_HEIGHT = 16;
     private static final List<ProjectSearchPrefixOption> PROJECT_SEARCH_PREFIX_OPTIONS = List.of(
-            new ProjectSearchPrefixOption("@me", "gui.todolist.project.search.prefix.me.desc", "我创建的项目", "Projects I created"),
-            new ProjectSearchPrefixOption("@ma", "gui.todolist.project.search.prefix.ma.desc", "我管理的项目", "Projects I manage"),
-            new ProjectSearchPrefixOption("@in", "gui.todolist.project.search.prefix.in.desc", "我加入的项目", "Projects I joined")
+            new ProjectSearchPrefixOption("@me", "gui.todolist.project.search.prefix.me.desc", "Created by me", "Projects I created"),
+            new ProjectSearchPrefixOption("@ma", "gui.todolist.project.search.prefix.ma.desc", "Managed by me", "Projects I manage"),
+            new ProjectSearchPrefixOption("@in", "gui.todolist.project.search.prefix.in.desc", "Joined", "Projects I joined")
     );
 
     /**
