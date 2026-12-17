@@ -276,7 +276,7 @@ final class TodoScreenWidgetBuildSupport {
         int viewButtonsY = spaceButtonsY + sidebarControlHeight + sidebarSectionGap;
         int teamViewButtonGap = 4;
         int teamViewButtonWidth = Math.max(26, (sidebarInnerWidth - teamViewButtonGap * 2) / 3);
-        Button myViewButton = Button.builder(Component.literal("\u6211\u7684"), b -> onMyViewClick.run())
+        Button myViewButton = Button.builder(Component.literal("Mine"), b -> onMyViewClick.run())
                 .bounds(sidebarInnerX, viewButtonsY, teamViewButtonWidth, sidebarControlHeight).build();
 
         Button unassignedViewButton = Button.builder(TodoScreenUiMetricsSupport.getUnassignedTeamViewText(sidebarInnerWidth), b -> onUnassignedViewClick.run())
@@ -496,15 +496,15 @@ final class TodoScreenWidgetBuildSupport {
         int assignOthersButtonX = abandonButtonX + abandonButtonWidth + assignButtonGap;
         int assignOthersButtonWidth = Math.max(36, rightFieldWidth - claimButtonWidth - abandonButtonWidth - assignButtonGap * 2);
 
-        Button claimButton = Button.builder(Component.literal("\u9886\u53d6"), b -> onClaimClick.run())
+        Button claimButton = Button.builder(Component.literal("Claim"), b -> onClaimClick.run())
                 .bounds(assignsX, teamButtonsTop, claimButtonWidth, assignButtonHeight).build();
         claimButton.active = false;
 
-        Button abandonButton = Button.builder(Component.literal("\u653e\u5f03"), b -> onAbandonClick.run())
+        Button abandonButton = Button.builder(Component.literal("Drop"), b -> onAbandonClick.run())
                 .bounds(abandonButtonX, teamButtonsTop, abandonButtonWidth, assignButtonHeight).build();
         abandonButton.active = false;
 
-        Button assignOthersButton = Button.builder(Component.literal("\u6307\u6d3e"), b -> onAssignOthersClick.run())
+        Button assignOthersButton = Button.builder(Component.literal("Assign"), b -> onAssignOthersClick.run())
                 .bounds(assignOthersButtonX, teamButtonsTop, assignOthersButtonWidth, assignButtonHeight).build();
         assignOthersButton.active = false;
 

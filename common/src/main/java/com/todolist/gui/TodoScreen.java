@@ -1360,7 +1360,7 @@ public class TodoScreen extends Screen implements ProjectManager.ProjectChangeLi
         }
         if (myViewButton != null) {
             myViewButton.visible = sidebarVisible;
-            myViewButton.setMessage(Component.literal("\u6211\u7684"));
+            myViewButton.setMessage(Component.literal("Mine"));
             myViewButton.active = sidebarVisible && currentSpaceMode == SpaceMode.TEAM && currentTaskViewOption != TaskViewOption.MY;
         }
         if (unassignedViewButton != null) {
@@ -1532,7 +1532,7 @@ public class TodoScreen extends Screen implements ProjectManager.ProjectChangeLi
     }
 
     /**
-     * 在"我的"视图下切换父任务中属于当前玩家的直属子任务的完成状态。
+     * 在"Mine"视图下切换父任务中属于当前玩家的直属子任务的完成状态。
      * 仅影响分配给当前玩家的子任务，不影响其他玩家的子任务；
      * 挂有触发器的子任务跳过，避免覆盖触发器的完成态与进度。
      *
@@ -4004,7 +4004,7 @@ public class TodoScreen extends Screen implements ProjectManager.ProjectChangeLi
 
     /**
      * 清空任务或其直属子任务上的领取信息。
-     * 在"我的"视图下仅清空属于当前玩家的子任务，不影响其他玩家领取的子任务。
+     * 在"Mine"视图下仅清空属于当前玩家的子任务，不影响其他玩家领取的子任务。
      *
      * @param task 目标任务
      * @param managedTasks 当前任务快照
@@ -4708,7 +4708,7 @@ public class TodoScreen extends Screen implements ProjectManager.ProjectChangeLi
             teamSpaceButton.active = teamProjectsEnabled && currentSpaceMode != SpaceMode.TEAM;
         }
         if (myViewButton != null) {
-            myViewButton.setMessage(Component.literal("\u6211\u7684"));
+            myViewButton.setMessage(Component.literal("Mine"));
             myViewButton.active = currentSpaceMode == SpaceMode.TEAM && currentTaskViewOption != TaskViewOption.MY;
         }
         if (unassignedViewButton != null) {
