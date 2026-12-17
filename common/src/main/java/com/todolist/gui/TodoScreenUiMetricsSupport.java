@@ -83,7 +83,7 @@ final class TodoScreenUiMetricsSupport {
     }
 
     static Component getUnassignedTeamViewText(int sidebarWidth) {
-        return Component.literal(sidebarWidth <= 128 ? "待领" : "待领取");
+        return Component.literal(sidebarWidth <= 128 ? "Open" : "Unclaimed");
     }
 
     static Component getAllTeamViewText() {
